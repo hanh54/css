@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Xóa Phim</title>
+</head>
+<body>
+    <h1>Xóa Phim</h1>
+    <form method="POST" action="{{ url_for('delete_movie') }}">
+        <label for="ma_phim">Mã phim cần xóa:</label>
+        <input type="text" id="ma_phim" name="ma_phim" required>
+        <button type="submit">Xóa</button>
+    </form>
+
+    <br>
+    <a href="{{ url_for('index') }}">⬅ Quay lại Trang chủ</a>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Tìm kiếm phim</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="container mt-4">
+
+<h2>🔍 Tìm kiếm phim</h2>
+
+<form method="POST" action="{{ url_for('search_movie') }}">
+    <div class="mb-3">
+        <label for="ma_phim" class="form-label">Nhập mã phim:</label>
+        <input type="text" name="ma_phim" id="ma_phim" class="form-control" required>
+    </div>
+    <button type="submit" class="btn btn-primary">Tìm</button>
+    <a href="{{ url_for('index') }}" class="btn btn-secondary">Quay lại</a>
+</form>
+
+</body>
+</html>
